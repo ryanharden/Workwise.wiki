@@ -1,1 +1,1 @@
-![Workwise](https://github.com/ryanharden/Workwise/assets/97706696/55b3c9c3-007f-4570-9a43-a9e5642c677c)
+![Workwise](https://github.com/ryanharden/Workwise/assets/97706696/3409fd8a-a816-4c08-8425-d3334cf0feec)
